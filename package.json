@@ -60,7 +60,7 @@
     "stylelint": "^14.16.1",
     "ts-loader": "^9.5.1",
     "typescript": "^5.6.2",
-    "webpack": "^5.91.0"
+    "webpack": "^5.105.0"
   },
   "stylelint": {
     "extends": "./node_modules/@wordpress/scripts/config/.stylelintrc.json"
